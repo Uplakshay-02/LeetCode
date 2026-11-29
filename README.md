@@ -96,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0001-two-sum) |
 | [0039-combination-sum](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0039-combination-sum) |
 | [0128-longest-consecutive-sequence](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0128-longest-consecutive-sequence) |
+| [0136-single-number](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0136-single-number) |
 | [0560-subarray-sum-equals-k](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0560-subarray-sum-equals-k) |
 | [0705-design-hashset](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0705-design-hashset) |
 | [1019-next-greater-node-in-linked-list](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/1019-next-greater-node-in-linked-list) |
@@ -119,4 +120,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0560-subarray-sum-equals-k](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0560-subarray-sum-equals-k) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0136-single-number](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0136-single-number) |
 <!---LeetCode Topics End-->
