@@ -132,6 +132,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0136-single-number](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0136-single-number) |
+| [0191-number-of-1-bits](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0191-number-of-1-bits) |
 ## Greedy
 |  |
 | ------- |
@@ -140,4 +141,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0020-valid-parentheses) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0191-number-of-1-bits](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0191-number-of-1-bits) |
 <!---LeetCode Topics End-->
