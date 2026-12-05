@@ -71,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0050-powx-n](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0050-powx-n) |
 | [0203-remove-linked-list-elements](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0206-reverse-linked-list) |
+| [0231-power-of-two](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0231-power-of-two) |
 | [0234-palindrome-linked-list](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0234-palindrome-linked-list) |
 | [2487-remove-nodes-from-linked-list](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/2487-remove-nodes-from-linked-list) |
 ## Stack
@@ -88,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0009-palindrome-number](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0009-palindrome-number) |
 | [0050-powx-n](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0050-powx-n) |
 | [0066-plus-one](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0066-plus-one) |
+| [0231-power-of-two](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0231-power-of-two) |
 | [0507-perfect-number](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0507-perfect-number) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 ## Monotonic Stack
@@ -133,6 +135,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0136-single-number](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0136-single-number) |
 | [0191-number-of-1-bits](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0191-number-of-1-bits) |
+| [0231-power-of-two](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0231-power-of-two) |
 | [0476-number-complement](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0476-number-complement) |
 ## Greedy
 |  |
