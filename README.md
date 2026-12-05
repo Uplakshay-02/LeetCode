@@ -107,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0066-plus-one) |
 | [0128-longest-consecutive-sequence](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0128-longest-consecutive-sequence) |
 | [0136-single-number](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0136-single-number) |
+| [0137-single-number-ii](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0137-single-number-ii) |
 | [0560-subarray-sum-equals-k](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0560-subarray-sum-equals-k) |
 | [0705-design-hashset](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0705-design-hashset) |
 | [1019-next-greater-node-in-linked-list](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/1019-next-greater-node-in-linked-list) |
@@ -134,6 +135,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0136-single-number](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0136-single-number) |
+| [0137-single-number-ii](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0137-single-number-ii) |
 | [0191-number-of-1-bits](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0191-number-of-1-bits) |
 | [0231-power-of-two](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0231-power-of-two) |
 | [0476-number-complement](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0476-number-complement) |
