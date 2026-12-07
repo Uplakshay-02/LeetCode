@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0141-linked-list-cycle](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0160-intersection-of-two-linked-lists) |
+| [0268-missing-number](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0268-missing-number) |
 | [0560-subarray-sum-equals-k](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0560-subarray-sum-equals-k) |
 | [0705-design-hashset](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0705-design-hashset) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/1781-sum-of-beauty-of-all-substrings) |
@@ -90,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0050-powx-n](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0050-powx-n) |
 | [0066-plus-one](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0066-plus-one) |
 | [0231-power-of-two](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0231-power-of-two) |
+| [0268-missing-number](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0268-missing-number) |
 | [0507-perfect-number](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0507-perfect-number) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 ## Monotonic Stack
@@ -108,6 +110,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0128-longest-consecutive-sequence](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0128-longest-consecutive-sequence) |
 | [0136-single-number](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0137-single-number-ii) |
+| [0268-missing-number](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0268-missing-number) |
 | [0560-subarray-sum-equals-k](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0560-subarray-sum-equals-k) |
 | [0705-design-hashset](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0705-design-hashset) |
 | [1019-next-greater-node-in-linked-list](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/1019-next-greater-node-in-linked-list) |
@@ -139,6 +142,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0190-reverse-bits](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0190-reverse-bits) |
 | [0191-number-of-1-bits](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0191-number-of-1-bits) |
 | [0231-power-of-two](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0231-power-of-two) |
+| [0268-missing-number](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0268-missing-number) |
 | [0461-hamming-distance](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0461-hamming-distance) |
 | [0476-number-complement](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0476-number-complement) |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/2220-minimum-bit-flips-to-convert-number) |
@@ -155,4 +159,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0190-reverse-bits](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0190-reverse-bits) |
 | [0191-number-of-1-bits](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0191-number-of-1-bits) |
+## Binary Search
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0268-missing-number) |
+## Sorting
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0268-missing-number) |
 <!---LeetCode Topics End-->
