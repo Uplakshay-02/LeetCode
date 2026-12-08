@@ -107,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0027-remove-element](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0027-remove-element) |
 | [0039-combination-sum](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0039-combination-sum) |
 | [0066-plus-one](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0066-plus-one) |
+| [0078-subsets](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0078-subsets) |
 | [0128-longest-consecutive-sequence](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0128-longest-consecutive-sequence) |
 | [0136-single-number](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0137-single-number-ii) |
@@ -127,6 +128,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0039-combination-sum](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0039-combination-sum) |
+| [0078-subsets](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0078-subsets) |
 ## Union-Find
 |  |
 | ------- |
@@ -138,6 +140,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0078-subsets](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0078-subsets) |
 | [0136-single-number](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0137-single-number-ii) |
 | [0190-reverse-bits](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0190-reverse-bits) |
