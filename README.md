@@ -61,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0142-linked-list-cycle-ii](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0160-intersection-of-two-linked-lists) |
 | [0234-palindrome-linked-list](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0234-palindrome-linked-list) |
+| [0455-assign-cookies](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0455-assign-cookies) |
 | [0876-middle-of-the-linked-list](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0876-middle-of-the-linked-list) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 ## Recursion
@@ -114,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0137-single-number-ii](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0137-single-number-ii) |
 | [0260-single-number-iii](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0260-single-number-iii) |
 | [0268-missing-number](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0268-missing-number) |
+| [0455-assign-cookies](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0455-assign-cookies) |
 | [0560-subarray-sum-equals-k](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0560-subarray-sum-equals-k) |
 | [0705-design-hashset](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0705-design-hashset) |
 | [1019-next-greater-node-in-linked-list](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/1019-next-greater-node-in-linked-list) |
@@ -157,6 +159,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0011-container-with-most-water) |
+| [0455-assign-cookies](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0455-assign-cookies) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -174,4 +177,9 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0268-missing-number) |
+| [0455-assign-cookies](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0455-assign-cookies) |
+## Quicksort
+|  |
+| ------- |
+| [0455-assign-cookies](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0455-assign-cookies) |
 <!---LeetCode Topics End-->
