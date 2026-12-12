@@ -64,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0455-assign-cookies](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0455-assign-cookies) |
 | [0876-middle-of-the-linked-list](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0876-middle-of-the-linked-list) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
+| [2410-maximum-matching-of-players-with-trainers](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/2410-maximum-matching-of-players-with-trainers) |
 ## Recursion
 |  |
 | ------- |
@@ -120,6 +121,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0705-design-hashset](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0705-design-hashset) |
 | [0860-lemonade-change](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0860-lemonade-change) |
 | [1019-next-greater-node-in-linked-list](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/1019-next-greater-node-in-linked-list) |
+| [2410-maximum-matching-of-players-with-trainers](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/2410-maximum-matching-of-players-with-trainers) |
 ## Design
 |  |
 | ------- |
@@ -162,6 +164,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0011-container-with-most-water) |
 | [0455-assign-cookies](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0455-assign-cookies) |
 | [0860-lemonade-change](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0860-lemonade-change) |
+| [2410-maximum-matching-of-players-with-trainers](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/2410-maximum-matching-of-players-with-trainers) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -180,6 +183,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0268-missing-number](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0268-missing-number) |
 | [0455-assign-cookies](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0455-assign-cookies) |
+| [2410-maximum-matching-of-players-with-trainers](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/2410-maximum-matching-of-players-with-trainers) |
 ## Quicksort
 |  |
 | ------- |
