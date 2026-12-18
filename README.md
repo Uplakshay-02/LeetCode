@@ -120,6 +120,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0268-missing-number) |
 | [0455-assign-cookies](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0455-assign-cookies) |
 | [0560-subarray-sum-equals-k](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0560-subarray-sum-equals-k) |
+| [0605-can-place-flowers](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0605-can-place-flowers) |
 | [0705-design-hashset](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0705-design-hashset) |
 | [0860-lemonade-change](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0860-lemonade-change) |
 | [1019-next-greater-node-in-linked-list](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/1019-next-greater-node-in-linked-list) |
@@ -167,6 +168,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0011-container-with-most-water) |
 | [0055-jump-game](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0055-jump-game) |
 | [0455-assign-cookies](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0455-assign-cookies) |
+| [0605-can-place-flowers](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0605-can-place-flowers) |
 | [0860-lemonade-change](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0860-lemonade-change) |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/2410-maximum-matching-of-players-with-trainers) |
 ## Bracket Sequences
