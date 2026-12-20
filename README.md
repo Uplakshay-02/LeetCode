@@ -97,6 +97,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0268-missing-number) |
 | [0507-perfect-number](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0507-perfect-number) |
+| [1137-n-th-tribonacci-number](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/1137-n-th-tribonacci-number) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 ## Monotonic Stack
@@ -200,8 +201,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0055-jump-game](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0055-jump-game) |
 | [0070-climbing-stairs](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0070-climbing-stairs) |
+| [1137-n-th-tribonacci-number](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/1137-n-th-tribonacci-number) |
 ## Memoization
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0070-climbing-stairs) |
+| [1137-n-th-tribonacci-number](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/1137-n-th-tribonacci-number) |
 <!---LeetCode Topics End-->
