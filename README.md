@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0020-valid-parentheses) |
 | [1021-remove-outermost-parentheses](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/1021-remove-outermost-parentheses) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/1781-sum-of-beauty-of-all-substrings) |
+| [3894-traffic-signal-color](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/3894-traffic-signal-color) |
 ## Counting
 |  |
 | ------- |
@@ -101,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1137-n-th-tribonacci-number](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/1137-n-th-tribonacci-number) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
+| [3894-traffic-signal-color](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/3894-traffic-signal-color) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -220,4 +222,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
+## Simulation
+|  |
+| ------- |
+| [3894-traffic-signal-color](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/3894-traffic-signal-color) |
 <!---LeetCode Topics End-->
