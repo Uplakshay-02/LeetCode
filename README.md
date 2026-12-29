@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0560-subarray-sum-equals-k) |
 | [0705-design-hashset](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0705-design-hashset) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/1781-sum-of-beauty-of-all-substrings) |
+| [3731-find-missing-elements](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/3731-find-missing-elements) |
 ## String
 |  |
 | ------- |
@@ -135,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1019-next-greater-node-in-linked-list](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/1019-next-greater-node-in-linked-list) |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/2410-maximum-matching-of-players-with-trainers) |
+| [3731-find-missing-elements](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/3731-find-missing-elements) |
 ## Design
 |  |
 | ------- |
@@ -206,6 +208,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0455-assign-cookies](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0455-assign-cookies) |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/2410-maximum-matching-of-players-with-trainers) |
+| [3731-find-missing-elements](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/3731-find-missing-elements) |
 ## Quicksort
 |  |
 | ------- |
