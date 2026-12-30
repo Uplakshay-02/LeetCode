@@ -124,6 +124,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0066-plus-one) |
 | [0078-subsets](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0078-subsets) |
 | [0128-longest-consecutive-sequence](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0128-longest-consecutive-sequence) |
+| [0135-candy](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0135-candy) |
 | [0136-single-number](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0137-single-number-ii) |
 | [0260-single-number-iii](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0260-single-number-iii) |
@@ -180,6 +181,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0011-container-with-most-water](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0011-container-with-most-water) |
 | [0055-jump-game](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0055-jump-game) |
+| [0135-candy](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0135-candy) |
 | [0455-assign-cookies](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0455-assign-cookies) |
 | [0605-can-place-flowers](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0605-can-place-flowers) |
 | [0678-valid-parenthesis-string](https://github.com/UpLUX-DefensoTech/LeetCode/tree/master/0678-valid-parenthesis-string) |
